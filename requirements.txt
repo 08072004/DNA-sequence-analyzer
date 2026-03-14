@@ -1,0 +1,7 @@
+biopython>=1.84
+numpy>=2.1
+matplotlib>=3.9
+PyQt6>=6.7
+PyQt6-WebEngine>=6.7
+py3Dmol>=2.0.3
+requests>=2.31.0
